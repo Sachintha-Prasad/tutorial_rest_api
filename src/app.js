@@ -25,7 +25,7 @@ const swaggerSpec = swaggerJSDoc({
     definition: {
         openapi: "3.0.0",
         info: {
-            title: "Rest Hard API",
+            title: "Tutorial REST API",
             version: "1.0.0",
             description: "API docs"
         },
